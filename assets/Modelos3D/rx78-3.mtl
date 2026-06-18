@@ -1,0 +1,86 @@
+# Blender 4.5.8 LTS MTL File: 'Untitteteled.blend'
+# www.blender.org
+
+newmtl Red2
+# Avoid Ns 0 because pow(light, 0) produces a constant specular highlight.
+Ns 16.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.760535 0.114436 0.072272
+# Keep reflected light very weak for a mostly matte plastic surface.
+Ks 0.030000 0.030000 0.030000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl black
+# Use a broad, soft highlight instead of a constant reflection.
+Ns 16.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.015908 0.015908 0.015908
+# Dark parts receive only a small amount of reflected light.
+Ks 0.030000 0.030000 0.030000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl blue
+# Use a low but nonzero exponent for a soft plastic finish.
+Ns 16.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.004148 0.082767 0.643170
+# Reduce specular strength without changing the blue base color.
+Ks 0.030000 0.030000 0.030000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl red
+# Use a broad highlight that does not make the red armor look metallic.
+Ns 16.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.712030 0.017332 0.021132
+# Reduce the amount of reflected light on the red armor.
+Ks 0.030000 0.030000 0.030000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl whine2
+# Keep the gray material softly shaded rather than uniformly shiny.
+Ns 16.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.578388 0.578388 0.578388
+# Use weak reflection so the diffuse gray remains dominant.
+Ks 0.030000 0.030000 0.030000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl white
+# A nonzero exponent prevents specular light from covering the whole surface.
+Ns 16.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800023 0.800023 0.800023
+# Keep white armor highlights subtle instead of bright and reflective.
+Ks 0.030000 0.030000 0.030000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl yellow
+# Use the same soft plastic response for the yellow details.
+Ns 16.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000024 0.672457 0.003346
+# Keep reflections weak while preserving the original yellow base color.
+Ks 0.030000 0.030000 0.030000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2

@@ -1,0 +1,1 @@
+-IC:/Users/rafae/ProcessamentoGraficoGB/include -IC:/Users/rafae/ProcessamentoGraficoGB/common -IC:/Users/rafae/ProcessamentoGraficoGB/include/glad -I"C:/Users/rafae/ProcessamentoGraficoGB/build/_deps/glm-src" -I"C:/Users/rafae/ProcessamentoGraficoGB/build/_deps/stb_image-src" -I"C:/Users/rafae/ProcessamentoGraficoGB/build/_deps/glfw-src/include"
